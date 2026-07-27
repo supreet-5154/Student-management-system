@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern Student Management System platform to manage student information efficiently, securely, and effortlessly.">
+    <title>Student Management System | SMS</title>
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header class="header" id="header">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="index.html" class="nav-logo" aria-label="Student Management System Homepage">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <span class="logo-text">SMS</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-menu" id="nav-menu" role="menubar">
+                <li class="nav-item" role="none">
+                    <a href="#home" class="nav-link active" role="menuitem">Home</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#features" class="nav-link" role="menuitem">Features</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#about" class="nav-link" role="menuitem">About</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+                </li>
+                <li class="nav-item mobile-only" role="none">
+                    <a href="login.html" class="btn btn-primary nav-btn-mobile" role="menuitem">Login</a>
+                </li>
+            </ul>
+
+            <!-- Header Action Buttons -->
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-primary nav-btn">
+                    <span>Login</span>
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                </a>
+
+                <!-- Hamburger Menu Button for Mobile -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="badge">
+                        <i class="fa-solid fa-sparkles"></i> Next Generation Education Platform
+                    </span>
+                    <h1 class="hero-title">
+                        Student Management <span class="gradient-text">System</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        A modern platform to manage student information efficiently, securely, and effortlessly.
+                    </p>
+                    
+                    <div class="hero-cta">
+                        <a href="login.html" class="btn btn-primary btn-lg ripple-effect">
+                            <span>Login</span>
+                            <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                        </a>
+                        <a href="#features" class="btn btn-secondary btn-lg ripple-effect">
+                            <span>Learn More</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-trust">
+                        <div class="trust-avatars">
+                            <div class="avatar-img" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80')"></div>
+                            <div class="avatar-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80')"></div>
+                            <div class="avatar-img" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80')"></div>
+                            <div class="avatar-img" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80')"></div>
+                        </div>
+                        <div class="trust-text">
+                            <strong>Trusted by 500+</strong> active students & educators
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Illustration/Card Elements -->
+                <div class="hero-visual reveal">
+                    <div class="glass-card hero-main-card floating-element">
+                        <div class="card-header-mock">
+                            <div class="dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="mock-title">Dashboard Overview</span>
+                        </div>
+                        <div class="card-body-mock">
+                            <div class="mock-metric">
+                                <div class="metric-icon blue">
+                                    <i class="fa-solid fa-user-graduate"></i>
+                                </div>
+                                <div class="metric-info">
+                                    <span>Total Active Students</span>
+                                    <h3>1,248</h3>
+                                </div>
+                                <span class="metric-badge positive">+12%</span>
+                            </div>
+
+                            <div class="mock-graph">
+                                <div class="bar-item" style="--height: 40%"></div>
+                                <div class="bar-item" style="--height: 65%"></div>
+                                <div class="bar-item" style="--height: 50%"></div>
+                                <div class="bar-item" style="--height: 85%"></div>
+                                <div class="bar-item" style="--height: 70%"></div>
+                                <div class="bar-item" style="--height: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Mini Card 1 -->
+                    <div class="glass-card floating-card mini-card-1 floating-element-slow">
+                        <i class="fa-solid fa-circle-check icon-success"></i>
+                        <div>
+                            <h4>99% Attendance</h4>
+                            <p>Real-time updates</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Mini Card 2 -->
+                    <div class="glass-card floating-card mini-card-2 floating-element-reverse">
+                        <i class="fa-solid fa-shield-halved icon-shield"></i>
+                        <div>
+                            <h4>AES-256 Security</h4>
+                            <p>Encrypted Data</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-badge">Key Features</span>
+                    <h2 class="section-title">Everything You Need to Manage Education</h2>
+                    <p class="section-description">
+                        Designed for modern institutions to streamline workflows, enhance security, and deliver real-time metrics.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card glass-card reveal">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-book-bookmark feature-icon"></i>
+                        </div>
+                        <h3 class="feature-title">📚 Student Records</h3>
+                        <p class="feature-text">
+                            Manage student information easily with centralized database access, document storage, and profile management.
+                        </p>
+                        <a href="#about" class="feature-link">
+                            <span>Read more</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card glass-card reveal">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-chart-column feature-icon"></i>
+                        </div>
+                        <h3 class="feature-title">📊 Performance Tracking</h3>
+                        <p class="feature-text">
+                            Monitor academic performance and attendance in real time with interactive analytics and automated reporting.
+                        </p>
+                        <a href="#about" class="feature-link">
+                            <span>Read more</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card glass-card reveal">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-lock feature-icon"></i>
+                        </div>
+                        <h3 class="feature-title">🔒 Secure Login</h3>
+                        <p class="feature-text">
+                            Role-based authentication for secure access, safeguarding administrative and confidential student records.
+                        </p>
+                        <a href="#about" class="feature-link">
+                            <span>Read more</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="feature-card glass-card reveal">
+                        <div class="feature-icon-wrapper">
+                            <i class="fa-solid fa-bolt feature-icon"></i>
+                        </div>
+                        <h3 class="feature-title">⚡ Fast & Responsive</h3>
+                        <p class="feature-text">
+                            Optimized for speed and usability across mobile phones, tablets, and desktop computers with zero lag.
+                        </p>
+                        <a href="#about" class="feature-link">
+                            <span>Read more</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about-wrapper glass-card reveal">
+                    <div class="about-content">
+                        <span class="section-badge">About SMS</span>
+                        <h2 class="about-title">Transforming Educational Management</h2>
+                        <p class="about-description">
+                            The Student Management System simplifies educational administration by providing an intuitive interface for managing students, records, attendance, and academic information.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <span>Intuitive Dashboard for Staff & Faculty</span>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <span>Automated Attendance & Grade Processing</span>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-icon">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <span>Enterprise Grade Data Protection</span>
+                            </div>
+                        </div>
+
+                        <div class="about-cta">
+                            <a href="login.html" class="btn btn-primary ripple-effect">
+                                <span>Get Started Today</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-visual">
+                        <div class="about-card-graphic">
+                            <div class="graphic-badge">
+                                <i class="fa-solid fa-award"></i>
+                                <span>EdTech Excellence 2026</span>
+                            </div>
+                            <div class="graphic-circle">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <div class="graphic-stats">
+                                <div class="stat-pill">
+                                    <i class="fa-solid fa-shield-check"></i> 100% Reliable
+                                </div>
+                                <div class="stat-pill">
+                                    <i class="fa-solid fa-cloud"></i> Cloud Synchronized
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="stats section" id="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <!-- Stat 1 -->
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="500" data-suffix="+">0</h3>
+                        <p class="stat-label">Students</p>
+                    </div>
+
+                    <!-- Stat 2 -->
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="50" data-suffix="+">0</h3>
+                        <p class="stat-label">Teachers</p>
+                    </div>
+
+                    <!-- Stat 3 -->
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon emerald">
+                            <i class="fa-solid fa-book-open-reader"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="20" data-suffix="+">0</h3>
+                        <p class="stat-label">Courses</p>
+                    </div>
+
+                    <!-- Stat 4 -->
+                    <div class="stat-card glass-card reveal">
+                        <div class="stat-icon amber">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="stat-number" data-target="99" data-suffix="%">0</h3>
+                        <p class="stat-label">Success Rate</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact-card glass-card reveal">
+                    <div class="contact-header">
+                        <span class="section-badge">Get In Touch</span>
+                        <h2 class="section-title">Have Questions or Need Support?</h2>
+                        <p class="section-description">Reach out to our support team and we'll respond within 24 hours.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <a href="mailto:support@studentmanagementsystem.com" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span>Email Us</span>
+                                <h4>support@studentmanagementsystem.com</h4>
+                            </div>
+                        </a>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span>Main Campus</span>
+                                <h4>Educational Hub, Tech Avenue</h4>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span>Call Us</span>
+                                <h4>+1 (800) 555-0199</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span>Student Management System</span>
+                </a>
+                <p class="footer-tagline">
+                    Empowering educational institutions with smart, secure, and seamless management solutions.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 class="footer-heading">Contact Information</h4>
+                <p><i class="fa-solid fa-envelope"></i> support@studentmanagementsystem.com</p>
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub Repository" class="social-link">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" class="social-link">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="social-link">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>&copy; 2026 Student Management System. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
