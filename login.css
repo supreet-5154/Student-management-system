@@ -1,0 +1,55 @@
+body{
+    background:#4CAF50;
+    font-family:Arial;
+}
+
+.login-box{
+
+    width:350px;
+
+    margin:100px auto;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0 0 10px gray;
+}
+
+input{
+
+    width:90%;
+
+    padding:10px;
+
+    margin:10px;
+}
+
+button{
+
+    width:95%;
+
+    padding:10px;
+
+    background:#4CAF50;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    background:green;
+}
+
+#message{
+
+    color:red;
+}

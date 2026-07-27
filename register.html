@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System - Register</r
+    ><link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-box">
+
+    <h1>Student Management System</h1>
+
+    <h2>Register</h2>
+
+    <form>
+
+        <input type="text" id="new-username" placeholder="Username">
+
+        <input type="password" id="new-password" placeholder="Password">
+
+        <input type="password" id="confirm-password" placeholder="Confirm Password">
+
+        <button type="button" onclick="registerUser()">Register</button>
+
+    </form>
+
+    <p id="register-message"></p>
+
+    <button type="button" onclick="window.location.href='login.html'">Back to Login</button>
+
+</div>
+
+<script>
+function registerUser(){
+    const username = document.getElementById('new-username').value;
+    const password = document.getElementById('new-password').value;
+    const confirmPassword = document.getElementById('confirm-password').value;
+    const message = document.getElementById('register-message');
+
+    if (!username) {
+        message.style.color = 'red';
+        message.textContent = 'Enter Username';
+        return;
+    }
+    if (!password) {
+        message.style.color = 'red';
+        message.textContent = 'Enter Password';
+        return;
+    }
+    if (password.length < 6) {
+        message.style.color = 'red';
+        message.textContent = 'Password must contain at least 6 characters';
+        return;
+    }
+    if (password !== confirmPassword) {
+        message.style.color = 'red';
+        message.textContent = 'Passwords do not match';
+        return;
+    }
+
+    message.style.color = 'green';
+    message.textContent = 'Registration Successful';
+}
+</script>
+
+</body>
+</html>
