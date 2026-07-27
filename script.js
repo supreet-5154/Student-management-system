@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     /* --------------------------------------------------------------------------
        1. Elements Configuration
        -------------------------------------------------------------------------- */
-    const header = document.getElementById('header');
+    const header = document.getElementByID('header');
     const hamburger = document.getElementById('hamburger');
     const navMenu = document.getElementById('nav-menu');
     const navLinks = document.querySelectorAll('.nav-link');
