@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const navLinks = document.querySelectorAll('.nav-link');
     const backToTopBtn = document.getElementById('backToTop');
     const revealElements = document.querySelectorAll('.reveal');
-    const statNumbers = document.querySelectorAll('.stat-number');
+    const statNumbers = document.querySelectorAll('.stat-numbers');
 
     /* --------------------------------------------------------------------------
        2. Sticky Header Handler
